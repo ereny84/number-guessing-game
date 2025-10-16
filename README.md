@@ -76,7 +76,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 👤 Author
 
-Eren
+Eren Yildirim
 
 ## 🌟 Show Your Support
 
